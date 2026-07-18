@@ -1,542 +1,585 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sarthak Shishodia - AI/ML Engineer &amp; Software Developer</title>
-<meta name="description" content="Portfolio of Sarthak Shishodia - AI/ML Developer, Computer Vision &amp; IoT builder, Software Engineer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarthak Shishodia - AI/ML Engineer &amp; Software Developer</title>
+  <meta name="description"
+    content="Portfolio of Sarthak Shishodia - AI/ML Developer, Computer Vision &amp; IoT builder, Software Engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-<!-- Scanline / noise overlay -->
-<div class="scan-overlay" aria-hidden="true"></div>
+  <!-- Scanline / noise overlay -->
+  <div class="scan-overlay" aria-hidden="true"></div>
 
-<!-- Custom cursor dot (desktop) -->
-<div class="cursor-dot" aria-hidden="true"></div>
+  <!-- Custom cursor dot (desktop) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
 
-<!-- ============ NAV ============ -->
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#top" class="nav-mark">
-      <span class="nav-mark-bracket">[</span>SS<span class="nav-mark-bracket">]</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#work" data-label="01"><span class="idx">01</span>Work</a>
-      <a href="#experience" data-label="02"><span class="idx">02</span>Experience</a>
-      <a href="#skills" data-label="03"><span class="idx">03</span>Stack</a>
-      <a href="#awards" data-label="04"><span class="idx">04</span>Awards</a>
-      <a href="#contact" data-label="05"><span class="idx">05</span>Contact</a>
-    </nav>
-    <a class="nav-cta" href="#contact">
-      <span class="status-dot"></span> Open to work
-    </a>
-    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-  <div class="nav-mobile" id="navMobile">
-    <a href="#work">01 / Work</a>
-    <a href="#experience">02 / Experience</a>
-    <a href="#skills">03 / Stack</a>
-    <a href="#awards">04 / Awards</a>
-    <a href="#contact">05 / Contact</a>
-  </div>
-</header>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-mark">
+        <span class="nav-mark-bracket">[</span>SS<span class="nav-mark-bracket">]</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work" data-label="01"><span class="idx">01</span>Work</a>
+        <a href="#experience" data-label="02"><span class="idx">02</span>Experience</a>
+        <a href="#skills" data-label="03"><span class="idx">03</span>Stack</a>
+        <a href="#awards" data-label="04"><span class="idx">04</span>Awards</a>
+        <a href="#contact" data-label="05"><span class="idx">05</span>Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">
+        <span class="status-dot"></span> Open to work
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#work">01 / Work</a>
+      <a href="#experience">02 / Experience</a>
+      <a href="#skills">03 / Stack</a>
+      <a href="#awards">04 / Awards</a>
+      <a href="#contact">05 / Contact</a>
+    </div>
+  </header>
 
-<main id="top">
+  <main id="top">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="hero-inner">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
 
-      <div class="hero-copy">
-        <p class="hero-eyebrow">
-          <span class="rec-dot"></span>
-          <span class="typed-status" id="typedStatus"></span><span class="caret">_</span>
-        </p>
-        <h1 class="hero-title">
-          Sarthak<br>Shishodia
-        </h1>
-        <p class="hero-role">
-          AI/ML Engineer &amp; Software Developer -<br class="br-mobile">
-          building systems that <em>see, sense &amp; decide.</em>
-        </p>
-        <p class="hero-desc">
-          B.Tech CSE (AI) student at MIET, Meerut. Software Engineer, AI/ML Developer & Data Analytics Enthusiast with expertise in Python, Java, React.js, Cloud Technologies, and Computer Vision, experienced in building scalable web applications, intelligent ML solutions, and real-time IoT systems.
-        </p>
-        <div class="hero-actions">
-          <a href="#work" class="btn btn-primary">
-            <span>View work</span>
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a href="https://drive.google.com/file/d/1io9FfNNJtC9kUEVG33IMlIa0HzwqDDSK/view?usp=drivesdk" class="btn btn-ghost" download>
-            <span>Download resume</span>
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V9M7 9L4 6M7 9L10 6M2 12H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="rec-dot"></span>
+            <span class="typed-status" id="typedStatus"></span><span class="caret">_</span>
+          </p>
+          <h1 class="hero-title">
+            Sarthak<br>Shishodia
+          </h1>
+          <p class="hero-role">
+            AI/ML Engineer &amp; Software Developer -<br class="br-mobile">
+            building systems that <em>see, sense &amp; decide.</em>
+          </p>
+          <p class="hero-desc">
+            B.Tech CSE (AI) student at MIET, Meerut. Software Engineer, AI/ML Developer & Data Analytics Enthusiast with
+            expertise in Python, Java, React.js, Cloud Technologies, and Computer Vision, experienced in building
+            scalable web applications, intelligent ML solutions, and real-time IoT systems.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              <span>View work</span>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="https://drive.google.com/file/d/1f2dHJ1zUVVUvM1MjgLUqI56P0jASJhCJ/view?usp=drivesdk" download>
+              <span>Download resume</span>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M7 1V9M7 9L4 6M7 9L10 6M2 12H12" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="8.66" data-decimal="true">0</span>
+              <span class="hero-stat-label">CGPA / 10</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="5">0</span>
+              <span class="hero-stat-label">Internships</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="5" data-suffix="+">0</span>
+              <span class="hero-stat-label">Projects</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count="1">0</span>
+              <span class="hero-stat-label">Governor's award</span>
+            </div>
+          </div>
         </div>
 
-        <div class="hero-stats">
-          <div class="hero-stat">
-            <span class="hero-stat-num" data-count="8.66" data-decimal="true">0</span>
-            <span class="hero-stat-label">CGPA / 10</span>
+        <div class="hero-frame">
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-tr"></div>
+          <div class="hud-corner hud-bl"></div>
+          <div class="hud-corner hud-br"></div>
+          <div class="hud-tag hud-tag-top">
+            <span class="idx">SUBJECT</span>
           </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num" data-count="5">0</span>
-            <span class="hero-stat-label">Internships</span>
+          <img src="profile pic.jpeg" alt="Sarthak Shishodia" class="hero-photo">
+          <div class="hud-tag hud-tag-bottom">
+            <span class="status-dot"></span> Detection confidence: <span class="hud-conf">99.2%</span>
           </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num" data-count="5" data-suffix="+">0</span>
-            <span class="hero-stat-label">Projects</span>
+          <div class="hud-scanline" aria-hidden="true"></div>
+        </div>
+
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>COMPUTER VISION&nbsp;&nbsp;◆&nbsp;&nbsp;MACHINE LEARNING&nbsp;&nbsp;◆&nbsp;&nbsp;IOT
+            SYSTEMS&nbsp;&nbsp;◆&nbsp;&nbsp;REACT.JS&nbsp;&nbsp;◆&nbsp;&nbsp;CLOUD
+            ARCHITECTURE&nbsp;&nbsp;◆&nbsp;&nbsp;PYTHON&nbsp;&nbsp;◆&nbsp;&nbsp;DATA
+            ANALYTICS&nbsp;&nbsp;◆&nbsp;&nbsp;FULL STACK DEVELOPMENT&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
+          <span>COMPUTER VISION&nbsp;&nbsp;◆&nbsp;&nbsp;MACHINE LEARNING&nbsp;&nbsp;◆&nbsp;&nbsp;IOT
+            SYSTEMS&nbsp;&nbsp;◆&nbsp;&nbsp;REACT.JS&nbsp;&nbsp;◆&nbsp;&nbsp;CLOUD
+            ARCHITECTURE&nbsp;&nbsp;◆&nbsp;&nbsp;PYTHON&nbsp;&nbsp;◆&nbsp;&nbsp;DATA
+            ANALYTICS&nbsp;&nbsp;◆&nbsp;&nbsp;FULL STACK DEVELOPMENT&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK / PROJECTS ============ -->
+    <section class="section" id="work">
+      <div class="section-head">
+        <p class="section-eyebrow"><span class="idx">01</span> Selected work</p>
+        <h2 class="section-title">Systems built to notice<br>what others miss.</h2>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project-card project-featured" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-tr"></div>
+          <div class="hud-corner hud-bl"></div>
+          <div class="hud-corner hud-br"></div>
+          <div class="project-card-top">
+            <span class="project-tag">Award winner — AKTU 2025</span>
+            <span class="project-date">Apr — Aug 2025</span>
           </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num" data-count="1">0</span>
-            <span class="hero-stat-label">Governor's award</span>
+          <h3 class="project-title">Life Vision</h3>
+          <p class="project-sub">AI-based 360° smart navigation device for the visually impaired</p>
+          <p class="project-desc">
+            An assistive wearable that gives visually impaired users a working sense of
+            the space around them. Real-time object detection runs alongside ultrasonic
+            sensors and GPS, with voice feedback closing the loop - detect, locate, speak,
+            react. Recognised by the Hon'ble Governor of Uttar Pradesh for innovation
+            with measurable social impact.
+          </p>
+          <ul class="project-points">
+            <li>360° obstacle detection fusing computer vision with ultrasonic sensor arrays</li>
+            <li>GPS-guided path planning with live voice feedback for navigation</li>
+            <li>Hazard-detection algorithms tuned for real-world mobility, not lab conditions</li>
+          </ul>
+          <div class="project-stack">
+            <span>Python</span><span>Computer Vision</span><span>IoT</span><span>Sensors</span>
+          </div>
+          <div class="project-result">
+            <span class="result-dot"></span>
+            Won the AKTU Accessibility Student Startup Award 2025
+          </div>
+        </article>
+
+        <div class="project-grid">
+
+          <article class="project-card" data-frame>
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
+            <div class="project-card-top">
+              <span class="project-tag">92% accuracy</span>
+              <span class="project-date">2025</span>
+            </div>
+            <h3 class="project-title">Crop Yield Prediction</h3>
+            <p class="project-sub">ML system for optimal crop selection &amp; yield estimation</p>
+            <p class="project-desc">
+              Trained Random Forest and XGBoost models on soil nutrients, pH, rainfall
+              and temperature across 10,000+ agricultural records, then wrapped it in an
+              interface farmers can actually use, enter field conditions, get a ranked
+              crop recommendation with expected yield.
+            </p>
+            <div class="project-stack">
+              <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>XGBoost</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-frame>
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
+            <div class="project-card-top">
+              <span class="project-tag">−30% mortality</span>
+              <span class="project-date">2026</span>
+            </div>
+            <h3 class="project-title">Farm Guardian</h3>
+            <p class="project-sub">IoT &amp; AI-powered livestock health monitoring</p>
+            <p class="project-desc">
+              Temperature, heart-rate and motion sensors feed a predictive health model
+              that flags disease risk before it's visible to the eye, then pushes an
+              alert to a cloud dashboard so farmers can act in time, not after the fact.
+            </p>
+            <div class="project-stack">
+              <span>IoT</span><span>Machine Learning</span><span>Python</span><span>Sensors</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-frame>
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
+            <div class="project-card-top">
+              <span class="project-tag">85% accuracy</span>
+              <span class="project-date">2026</span>
+            </div>
+            <h3 class="project-title">NeuroBehavior OS</h3>
+            <p class="project-sub">AI-powered digital addiction &amp; stress prediction</p>
+            <p class="project-desc">
+              Behavioral pattern analysis that spots early signs of digital addiction and
+              rising stress, then turns that signal into personalised interventions and
+              wellness nudges - built so the alert arrives before the burnout does.
+            </p>
+            <div class="project-stack">
+              <span>Machine Learning</span><span>Python</span><span>Analytics</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-frame>
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
+            <div class="project-card-top">
+              <span class="project-tag">In progress</span>
+              <span class="project-date">2026 - Present</span>
+            </div>
+            <h3 class="project-title">NeuroScan AI</h3>
+            <p class="project-sub">Multi-CNN ensemble brain disease detection</p>
+            <p class="project-desc">
+              An ensemble of convolutional networks reading MRI scans to classify brain
+              disease with a confidence score attached to every call, built as a
+              web platform that takes an upload and returns a diagnostic-style report.
+            </p>
+            <div class="project-stack">
+              <span>CNN</span><span>Deep Learning</span><span>Healthcare AI</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section-dark" id="experience">
+      <div class="section-head">
+        <p class="section-eyebrow light"><span class="idx">02</span> Experience log</p>
+        <h2 class="section-title light">Five roles. One thread -<br>ship, measure, repeat.</h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-rail"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>AI &amp; Data Analyst Intern</h3>
+              <span class="timeline-date">Apr 2026 - May 2026</span>
+            </div>
+            <p class="timeline-org">XYlofy AI · Remote</p>
+            <p class="timeline-desc">
+              Built a fraud detection system end-to-end - preprocessing, feature
+              engineering, model training - then shipped an interactive Streamlit
+              dashboard so the insights didn't stay locked in a notebook.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-rail"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Web Developer &amp; Video Editor</h3>
+              <span class="timeline-date">Jan 2025 - 2026</span>
+            </div>
+            <p class="timeline-org">GDG On Campus, MIET · Meerut</p>
+            <p class="timeline-desc">
+              Rebuilt campus event sites in React, lifting engagement 40% with a UI/UX
+              overhaul. Produced promo content for 10+ workshops and helped run
+              HACK-HEIST, a 36-hour hackathon that pulled in 200+ participants.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-rail"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Artificial Intelligence Intern</h3>
+              <span class="timeline-date">Sep 2025 - Oct 2025</span>
+            </div>
+            <p class="timeline-org">Codec Technologies Pvt. Ltd.</p>
+            <p class="timeline-desc">
+              A focused month inside ML pipelines - data preprocessing, feature
+              engineering, and end-to-end model development with scikit-learn,
+              pandas and NumPy.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-rail"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Java Full Stack Developer Intern</h3>
+              <span class="timeline-date">Jan 2025 - Mar 2025</span>
+            </div>
+            <p class="timeline-org">Eduskills Academy · Virtual</p>
+            <p class="timeline-desc">
+              Shipped full-stack apps on Java, Spring Boot, React.js and MongoDB -
+              REST APIs, microservices, auth systems and database optimisation,
+              front to back.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-rail"><span class="timeline-dot"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Content Writing Intern</h3>
+              <span class="timeline-date">Jun 2025 - Jul 2025</span>
+            </div>
+            <p class="timeline-org">InAmigos Foundation (MCA, Govt. of India)</p>
+            <p class="timeline-desc">
+              Wrote technical documentation and educational content supporting
+              social-impact initiatives.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section-head">
+        <p class="section-eyebrow"><span class="idx">03</span> The stack</p>
+        <h2 class="section-title">Tools I reach for<br>without thinking twice.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">Languages</h3>
+          <div class="skill-tags">
+            <span>Java</span><span>Python</span><span>C</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">Web</h3>
+          <div class="skill-tags">
+            <span>React.js</span><span>Node.js</span><span>Express.js</span><span>REST
+              APIs</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">AI / ML</h3>
+          <div class="skill-tags">
+            <span>TensorFlow</span><span>Computer Vision</span><span>CNN</span><span>Predictive Analytics</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">Cloud &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span>AWS</span><span>Elastic Beanstalk</span><span>Cloud Deployment</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">Data</h3>
+          <div class="skill-tags">
+            <span>MongoDB</span><span>MySQL</span><span>Query Optimisation</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">CS Fundamentals</h3>
+          <div class="skill-tags">
+            <span>DSA</span><span>OOPs</span><span>DBMS</span><span>OS</span><span>Networks</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">IoT &amp; Testing</h3>
+          <div class="skill-tags">
+            <span>Sensor Integration</span><span>Real-time Monitoring</span><span>Unit Testing</span>
+          </div>
+        </div>
+        <div class="skill-block" data-frame>
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-br"></div>
+          <h3 class="skill-block-title">Tools</h3>
+          <div class="skill-tags">
+            <span>Git</span><span>Tableau</span><span>Excel</span><span>Streamlit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS / CERTS ============ -->
+    <section class="section section-dark" id="awards">
+      <div class="section-head">
+        <p class="section-eyebrow light"><span class="idx">04</span> Recognition</p>
+        <h2 class="section-title light">Proof of work, on<br>the record.</h2>
+      </div>
+
+      <div class="awards-list">
+        <div class="award-row">
+          <div class="award-row-left">
+            <span class="award-icon">🏛️</span>
+            <div>
+              <h3>AKTU Accessibility Student Startup Award 2025</h3>
+              <p>Awarded by the Hon'ble Governor of Uttar Pradesh, Smt. Anandiben Patel, and AKTU — for <em>Life
+                  Vision</em>'s innovation &amp; social impact.</p>
+            </div>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-row-left">
+            <span class="award-icon">🏆</span>
+            <div>
+              <h3>HACKFEST 1.0 — Champion</h3>
+              <p>1st position out of 50+ competing teams, hosted by the CXI Club at MIET.</p>
+            </div>
+          </div>
+        </div>
+        <div class="award-row">
+          <div class="award-row-left">
+            <span class="award-icon">🎤</span>
+            <div>
+              <h3>HACK-HEIST Organiser Certificate</h3>
+              <p>Certificate of Appreciation for co-organising a 36-hour GDG hackathon with 200+ participants.</p>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="hero-frame">
+      <div class="cert-grid">
+        <div class="cert-chip">Exploratory Data Analysis <span>Futureskills Prime(Nasscom IT-ITeS SSC)</span></div>
+        <div class="cert-chip">AWS APAC Solutions Architecture <span>Forage</span></div>
+        <div class="cert-chip">Cisco Networking Essentials <span>Cisco</span></div>
+        <div class="cert-chip">Introduction to Cybersecurity <span>Cisco</span></div>
+        <div class="cert-chip">MongoDB Query Optimisation <span>MongoDB University</span></div>
+        <div class="cert-chip">Securing MongoDB: Auth &amp; AuthZ <span>MongoDB University</span></div>
+        <div class="cert-chip">Web Development in React.js <span>Coursera</span></div>
+        <div class="cert-chip">Google Ads Apps Certification <span>Google Skillshop</span></div>
+        <div class="cert-chip">Deloitte Technology Job Simulation <span>Forage</span></div>
+        <div class="cert-chip">Deloitte Data Analytics Simulation <span>Forage</span></div>
+        <div class="cert-chip">Deloitte Cyber Security Simulation <span>Forage</span></div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="section-head">
+        <p class="section-eyebrow"><span class="idx">+</span> Education</p>
+      </div>
+      <div class="edu-list">
+        <div class="edu-row">
+          <div class="edu-row-main">
+            <h3>B.Tech, Computer Science &amp; Engineering (AI)</h3>
+            <p>Meerut Institute of Engineering and Technology (MIET) · Meerut, India</p>
+          </div>
+          <div class="edu-row-meta">
+            <span class="edu-score">CGPA 8.60/10</span>
+            <span class="edu-date">Aug 2023 - Feb 2027</span>
+          </div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-row-main">
+            <h3>Senior Secondary (XII), CBSE - Science</h3>
+            <p>The Avenue Public School · Meerut, India</p>
+          </div>
+          <div class="edu-row-meta">
+            <span class="edu-score">87.00%</span>
+            <span class="edu-date">2023</span>
+          </div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-row-main">
+            <h3>Secondary (X), CBSE</h3>
+            <p>The Avenue Public School · Meerut, India</p>
+          </div>
+          <div class="edu-row-meta">
+            <span class="edu-score">91.66%</span>
+            <span class="edu-date">2021</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-contact" id="contact">
+      <div class="contact-inner">
         <div class="hud-corner hud-tl"></div>
         <div class="hud-corner hud-tr"></div>
         <div class="hud-corner hud-bl"></div>
         <div class="hud-corner hud-br"></div>
-        <div class="hud-tag hud-tag-top">
-          <span class="idx">SUBJECT</span>
-        </div>
-        <img src="profile pic.jpeg" alt="Sarthak Shishodia" class="hero-photo">
-        <div class="hud-tag hud-tag-bottom">
-          <span class="status-dot"></span> Detection confidence: <span class="hud-conf">99.2%</span>
-        </div>
-        <div class="hud-scanline" aria-hidden="true"></div>
-      </div>
-
-    </div>
-    <div class="hero-marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>COMPUTER VISION&nbsp;&nbsp;◆&nbsp;&nbsp;MACHINE LEARNING&nbsp;&nbsp;◆&nbsp;&nbsp;IOT SYSTEMS&nbsp;&nbsp;◆&nbsp;&nbsp;REACT.JS&nbsp;&nbsp;◆&nbsp;&nbsp;CLOUD ARCHITECTURE&nbsp;&nbsp;◆&nbsp;&nbsp;PYTHON&nbsp;&nbsp;◆&nbsp;&nbsp;DATA ANALYTICS&nbsp;&nbsp;◆&nbsp;&nbsp;FULL STACK DEVELOPMENT&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
-        <span>COMPUTER VISION&nbsp;&nbsp;◆&nbsp;&nbsp;MACHINE LEARNING&nbsp;&nbsp;◆&nbsp;&nbsp;IOT SYSTEMS&nbsp;&nbsp;◆&nbsp;&nbsp;REACT.JS&nbsp;&nbsp;◆&nbsp;&nbsp;CLOUD ARCHITECTURE&nbsp;&nbsp;◆&nbsp;&nbsp;PYTHON&nbsp;&nbsp;◆&nbsp;&nbsp;DATA ANALYTICS&nbsp;&nbsp;◆&nbsp;&nbsp;FULL STACK DEVELOPMENT&nbsp;&nbsp;◆&nbsp;&nbsp;</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WORK / PROJECTS ============ -->
-  <section class="section" id="work">
-    <div class="section-head">
-      <p class="section-eyebrow"><span class="idx">01</span> Selected work</p>
-      <h2 class="section-title">Systems built to notice<br>what others miss.</h2>
-    </div>
-
-    <div class="project-list">
-
-      <article class="project-card project-featured" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-tr"></div>
-        <div class="hud-corner hud-bl"></div><div class="hud-corner hud-br"></div>
-        <div class="project-card-top">
-          <span class="project-tag">Award winner — AKTU 2025</span>
-          <span class="project-date">Apr — Aug 2025</span>
-        </div>
-        <h3 class="project-title">Life Vision</h3>
-        <p class="project-sub">AI-based 360° smart navigation device for the visually impaired</p>
-        <p class="project-desc">
-          An assistive wearable that gives visually impaired users a working sense of
-          the space around them. Real-time object detection runs alongside ultrasonic
-          sensors and GPS, with voice feedback closing the loop - detect, locate, speak,
-          react. Recognised by the Hon'ble Governor of Uttar Pradesh for innovation
-          with measurable social impact.
+        <p class="section-eyebrow light"><span class="idx">05</span> Get in touch</p>
+        <h2 class="contact-title">
+          Let's build something<br>that <em>notices things.</em>
+        </h2>
+        <p class="contact-sub">
+          Open to AI/ML, software engineering, Data Analysis and computer-vision roles -
+          full-time, internship, or just a good conversation about a hard problem.
         </p>
-        <ul class="project-points">
-          <li>360° obstacle detection fusing computer vision with ultrasonic sensor arrays</li>
-          <li>GPS-guided path planning with live voice feedback for navigation</li>
-          <li>Hazard-detection algorithms tuned for real-world mobility, not lab conditions</li>
-        </ul>
-        <div class="project-stack">
-          <span>Python</span><span>Computer Vision</span><span>IoT</span><span>Sensors</span>
+        <div class="contact-grid">
+          <a href="mailto:sarthakshishodia06@gmail.com" class="contact-card">
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">sarthakshishodia06@gmail.com</span>
+          </a>
+          <a href="tel:+919528767591" class="contact-card">
+            <span class="contact-card-label">Phone</span>
+            <span class="contact-card-value">+91 95287 67591</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sarthak-shishodia-8459ba28a/" target="_blank" rel="noopener"
+            class="contact-card">
+            <span class="contact-card-label">LinkedIn</span>
+            <span class="contact-card-value">/in/sarthak-shishodia</span>
+          </a>
+          <a href="https://github.com/sarthak3106" target="_blank" rel="noopener" class="contact-card" id="githubLink">
+            <span class="contact-card-label">GitHub</span>
+            <span class="contact-card-value">View repositories</span>
+          </a>
         </div>
-        <div class="project-result">
-          <span class="result-dot"></span>
-          Won the AKTU Accessibility Student Startup Award 2025
-        </div>
-      </article>
-
-      <div class="project-grid">
-
-        <article class="project-card" data-frame>
-          <div class="hud-corner hud-tl"></div><div class="hud-corner hud-tr"></div>
-          <div class="hud-corner hud-bl"></div><div class="hud-corner hud-br"></div>
-          <div class="project-card-top">
-            <span class="project-tag">92% accuracy</span>
-            <span class="project-date">2025</span>
-          </div>
-          <h3 class="project-title">Crop Yield Prediction</h3>
-          <p class="project-sub">ML system for optimal crop selection &amp; yield estimation</p>
-          <p class="project-desc">
-            Trained Random Forest and XGBoost models on soil nutrients, pH, rainfall
-            and temperature across 10,000+ agricultural records, then wrapped it in an
-            interface farmers can actually use, enter field conditions, get a ranked
-            crop recommendation with expected yield.
-          </p>
-          <div class="project-stack">
-            <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>XGBoost</span>
-          </div>
-        </article>
-
-        <article class="project-card" data-frame>
-          <div class="hud-corner hud-tl"></div><div class="hud-corner hud-tr"></div>
-          <div class="hud-corner hud-bl"></div><div class="hud-corner hud-br"></div>
-          <div class="project-card-top">
-            <span class="project-tag">−30% mortality</span>
-            <span class="project-date">2026</span>
-          </div>
-          <h3 class="project-title">Farm Guardian</h3>
-          <p class="project-sub">IoT &amp; AI-powered livestock health monitoring</p>
-          <p class="project-desc">
-            Temperature, heart-rate and motion sensors feed a predictive health model
-            that flags disease risk before it's visible to the eye, then pushes an
-            alert to a cloud dashboard so farmers can act in time, not after the fact.
-          </p>
-          <div class="project-stack">
-            <span>IoT</span><span>Machine Learning</span><span>Python</span><span>Sensors</span>
-          </div>
-        </article>
-
-        <article class="project-card" data-frame>
-          <div class="hud-corner hud-tl"></div><div class="hud-corner hud-tr"></div>
-          <div class="hud-corner hud-bl"></div><div class="hud-corner hud-br"></div>
-          <div class="project-card-top">
-            <span class="project-tag">85% accuracy</span>
-            <span class="project-date">2026</span>
-          </div>
-          <h3 class="project-title">NeuroBehavior OS</h3>
-          <p class="project-sub">AI-powered digital addiction &amp; stress prediction</p>
-          <p class="project-desc">
-            Behavioral pattern analysis that spots early signs of digital addiction and
-            rising stress, then turns that signal into personalised interventions and
-            wellness nudges - built so the alert arrives before the burnout does.
-          </p>
-          <div class="project-stack">
-            <span>Machine Learning</span><span>Python</span><span>Analytics</span>
-          </div>
-        </article>
-
-        <article class="project-card" data-frame>
-          <div class="hud-corner hud-tl"></div><div class="hud-corner hud-tr"></div>
-          <div class="hud-corner hud-bl"></div><div class="hud-corner hud-br"></div>
-          <div class="project-card-top">
-            <span class="project-tag">In progress</span>
-            <span class="project-date">2026 - Present</span>
-          </div>
-          <h3 class="project-title">NeuroScan AI</h3>
-          <p class="project-sub">Multi-CNN ensemble brain disease detection</p>
-          <p class="project-desc">
-            An ensemble of convolutional networks reading MRI scans to classify brain
-            disease with a confidence score attached to every call, built as a
-            web platform that takes an upload and returns a diagnostic-style report.
-          </p>
-          <div class="project-stack">
-            <span>CNN</span><span>Deep Learning</span><span>Healthcare AI</span>
-          </div>
-        </article>
-
+        <p class="contact-loc"><span class="status-dot"></span> Based in Meerut, Uttar Pradesh, India</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section section-dark" id="experience">
-    <div class="section-head">
-      <p class="section-eyebrow light"><span class="idx">02</span> Experience log</p>
-      <h2 class="section-title light">Five roles. One thread -<br>ship, measure, repeat.</h2>
-    </div>
+  </main>
 
-    <div class="timeline">
+  <footer class="footer">
+    <p>© <span id="year"></span> Sarthak Shishodia. Built from scratch</p>
+    <a href="#top" class="footer-top">Back to top ↑</a>
+  </footer>
 
-      <div class="timeline-item">
-        <div class="timeline-rail"><span class="timeline-dot"></span></div>
-        <div class="timeline-content">
-          <div class="timeline-top">
-            <h3>AI &amp; Data Analyst Intern</h3>
-            <span class="timeline-date">Apr 2026 - May 2026</span>
-          </div>
-          <p class="timeline-org">XYlofy AI · Remote</p>
-          <p class="timeline-desc">
-            Built a fraud detection system end-to-end - preprocessing, feature
-            engineering, model training - then shipped an interactive Streamlit
-            dashboard so the insights didn't stay locked in a notebook.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-rail"><span class="timeline-dot"></span></div>
-        <div class="timeline-content">
-          <div class="timeline-top">
-            <h3>Web Developer &amp; Video Editor</h3>
-            <span class="timeline-date">Jan 2025 - 2026</span>
-          </div>
-          <p class="timeline-org">GDG On Campus, MIET · Meerut</p>
-          <p class="timeline-desc">
-            Rebuilt campus event sites in React, lifting engagement 40% with a UI/UX
-            overhaul. Produced promo content for 10+ workshops and helped run
-            HACK-HEIST, a 36-hour hackathon that pulled in 200+ participants.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-rail"><span class="timeline-dot"></span></div>
-        <div class="timeline-content">
-          <div class="timeline-top">
-            <h3>Artificial Intelligence Intern</h3>
-            <span class="timeline-date">Sep 2025 - Oct 2025</span>
-          </div>
-          <p class="timeline-org">Codec Technologies Pvt. Ltd.</p>
-          <p class="timeline-desc">
-            A focused month inside ML pipelines - data preprocessing, feature
-            engineering, and end-to-end model development with scikit-learn,
-            pandas and NumPy.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-rail"><span class="timeline-dot"></span></div>
-        <div class="timeline-content">
-          <div class="timeline-top">
-            <h3>Java Full Stack Developer Intern</h3>
-            <span class="timeline-date">Jan 2025 - Mar 2025</span>
-          </div>
-          <p class="timeline-org">Eduskills Academy · Virtual</p>
-          <p class="timeline-desc">
-            Shipped full-stack apps on Java, Spring Boot, React.js and MongoDB -
-            REST APIs, microservices, auth systems and database optimisation,
-            front to back.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-rail"><span class="timeline-dot"></span></div>
-        <div class="timeline-content">
-          <div class="timeline-top">
-            <h3>Content Writing Intern</h3>
-            <span class="timeline-date">Jun 2025 - Jul 2025</span>
-          </div>
-          <p class="timeline-org">InAmigos Foundation (MCA, Govt. of India)</p>
-          <p class="timeline-desc">
-            Wrote technical documentation and educational content supporting
-            social-impact initiatives.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============ SKILLS ============ -->
-  <section class="section" id="skills">
-    <div class="section-head">
-      <p class="section-eyebrow"><span class="idx">03</span> The stack</p>
-      <h2 class="section-title">Tools I reach for<br>without thinking twice.</h2>
-    </div>
-
-    <div class="skills-grid">
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">Languages</h3>
-        <div class="skill-tags">
-          <span>Java</span><span>Python</span><span>C</span><span>JavaScript</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">Web</h3>
-        <div class="skill-tags">
-          <span>React.js</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>HTML5</span><span>CSS3</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">AI / ML</h3>
-        <div class="skill-tags">
-          <span>TensorFlow</span><span>Computer Vision</span><span>CNN</span><span>Predictive Analytics</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">Cloud &amp; DevOps</h3>
-        <div class="skill-tags">
-          <span>AWS</span><span>Elastic Beanstalk</span><span>Cloud Deployment</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">Data</h3>
-        <div class="skill-tags">
-          <span>MongoDB</span><span>MySQL</span><span>Query Optimisation</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">CS Fundamentals</h3>
-        <div class="skill-tags">
-          <span>DSA</span><span>OOPs</span><span>DBMS</span><span>OS</span><span>Networks</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">IoT &amp; Testing</h3>
-        <div class="skill-tags">
-          <span>Sensor Integration</span><span>Real-time Monitoring</span><span>Unit Testing</span>
-        </div>
-      </div>
-      <div class="skill-block" data-frame>
-        <div class="hud-corner hud-tl"></div><div class="hud-corner hud-br"></div>
-        <h3 class="skill-block-title">Tools</h3>
-        <div class="skill-tags">
-          <span>Git</span><span>Tableau</span><span>Excel</span><span>Streamlit</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ AWARDS / CERTS ============ -->
-  <section class="section section-dark" id="awards">
-    <div class="section-head">
-      <p class="section-eyebrow light"><span class="idx">04</span> Recognition</p>
-      <h2 class="section-title light">Proof of work, on<br>the record.</h2>
-    </div>
-
-    <div class="awards-list">
-      <div class="award-row">
-        <div class="award-row-left">
-          <span class="award-icon">🏛️</span>
-          <div>
-            <h3>AKTU Accessibility Student Startup Award 2025</h3>
-            <p>Awarded by the Hon'ble Governor of Uttar Pradesh, Smt. Anandiben Patel, and AKTU — for <em>Life Vision</em>'s innovation &amp; social impact.</p>
-          </div>
-        </div>
-      </div>
-      <div class="award-row">
-        <div class="award-row-left">
-          <span class="award-icon">🏆</span>
-          <div>
-            <h3>HACKFEST 1.0 — Champion</h3>
-            <p>1st position out of 50+ competing teams, hosted by the CXI Club at MIET.</p>
-          </div>
-        </div>
-      </div>
-      <div class="award-row">
-        <div class="award-row-left">
-          <span class="award-icon">🎤</span>
-          <div>
-            <h3>HACK-HEIST Organiser Certificate</h3>
-            <p>Certificate of Appreciation for co-organising a 36-hour GDG hackathon with 200+ participants.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="cert-grid">
-      <div class="cert-chip">Exploratory Data Analysis <span>Futureskills Prime(Nasscom IT-ITeS SSC)</span></div>
-      <div class="cert-chip">AWS APAC Solutions Architecture <span>Forage</span></div>
-      <div class="cert-chip">Cisco Networking Essentials <span>Cisco</span></div>
-      <div class="cert-chip">Introduction to Cybersecurity <span>Cisco</span></div>
-      <div class="cert-chip">MongoDB Query Optimisation <span>MongoDB University</span></div>
-      <div class="cert-chip">Securing MongoDB: Auth &amp; AuthZ <span>MongoDB University</span></div>
-      <div class="cert-chip">Web Development in React.js <span>Coursera</span></div>
-      <div class="cert-chip">Google Ads Apps Certification <span>Google Skillshop</span></div>
-      <div class="cert-chip">Deloitte Technology Job Simulation <span>Forage</span></div>
-      <div class="cert-chip">Deloitte Data Analytics Simulation <span>Forage</span></div>
-      <div class="cert-chip">Deloitte Cyber Security Simulation <span>Forage</span></div>
-    </div>
-  </section>
-
-  <!-- ============ EDUCATION ============ -->
-  <section class="section" id="education">
-    <div class="section-head">
-      <p class="section-eyebrow"><span class="idx">+</span> Education</p>
-    </div>
-    <div class="edu-list">
-      <div class="edu-row">
-        <div class="edu-row-main">
-          <h3>B.Tech, Computer Science &amp; Engineering (AI)</h3>
-          <p>Meerut Institute of Engineering and Technology (MIET) · Meerut, India</p>
-        </div>
-        <div class="edu-row-meta">
-          <span class="edu-score">CGPA 8.60/10</span>
-          <span class="edu-date">Aug 2023 - Feb 2027</span>
-        </div>
-      </div>
-      <div class="edu-row">
-        <div class="edu-row-main">
-          <h3>Senior Secondary (XII), CBSE - Science</h3>
-          <p>The Avenue Public School · Meerut, India</p>
-        </div>
-        <div class="edu-row-meta">
-          <span class="edu-score">87.00%</span>
-          <span class="edu-date">2023</span>
-        </div>
-      </div>
-      <div class="edu-row">
-        <div class="edu-row-main">
-          <h3>Secondary (X), CBSE</h3>
-          <p>The Avenue Public School · Meerut, India</p>
-        </div>
-        <div class="edu-row-meta">
-          <span class="edu-score">91.66%</span>
-          <span class="edu-date">2021</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="section section-contact" id="contact">
-    <div class="contact-inner">
-      <div class="hud-corner hud-tl"></div><div class="hud-corner hud-tr"></div>
-      <div class="hud-corner hud-bl"></div><div class="hud-corner hud-br"></div>
-      <p class="section-eyebrow light"><span class="idx">05</span> Get in touch</p>
-      <h2 class="contact-title">
-        Let's build something<br>that <em>notices things.</em>
-      </h2>
-      <p class="contact-sub">
-        Open to AI/ML, software engineering, Data Analysis and computer-vision roles -
-        full-time, internship, or just a good conversation about a hard problem.
-      </p>
-      <div class="contact-grid">
-        <a href="mailto:sarthakshishodia06@gmail.com" class="contact-card">
-          <span class="contact-card-label">Email</span>
-          <span class="contact-card-value">sarthakshishodia06@gmail.com</span>
-        </a>
-        <a href="tel:+919528767591" class="contact-card">
-          <span class="contact-card-label">Phone</span>
-          <span class="contact-card-value">+91 95287 67591</span>
-        </a>
-        <a href="https://www.linkedin.com/in/sarthak-shishodia-8459ba28a/" target="_blank" rel="noopener" class="contact-card">
-          <span class="contact-card-label">LinkedIn</span>
-          <span class="contact-card-value">/in/sarthak-shishodia</span>
-        </a>
-        <a href="https://github.com/sarthak3106" target="_blank" rel="noopener" class="contact-card" id="githubLink">
-          <span class="contact-card-label">GitHub</span>
-          <span class="contact-card-value">View repositories</span>
-        </a>
-      </div>
-      <p class="contact-loc"><span class="status-dot"></span> Based in Meerut, Uttar Pradesh, India</p>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <p>© <span id="year"></span> Sarthak Shishodia. Built from scratch</p>
-  <a href="#top" class="footer-top">Back to top ↑</a>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
